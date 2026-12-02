@@ -26,7 +26,7 @@ GullyHire is a job site I run. After working through exactly these checks it sco
 |---|---|---|
 | 100 | 94 | 91 |
 
-ChatGPT's bots read its pages about 7,200 times a week (late Nov 2026, from server logs), and some of its paying users found it through ChatGPT.
+ChatGPT's bots read its pages about 7,200 times a week (late Nov 2026, from server logs), and ChatGPT has started sending it paying users (the first on 29 Nov 2026).
 
 ## What it checks
 
