@@ -1,0 +1,8 @@
+{
+  "name": "getpicked",
+  "description": "getpicked: SEO, GEO and AEO audits and fixes from your terminal",
+  "owner": { "name": "Paulie-Aditya" },
+  "plugins": [
+    { "name": "getpicked", "source": "./", "description": "Audit and fix your site's SEO, GEO and AEO so Google and AI answer engines can read, quote and recommend it." }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "getpicked",
+  "version": "0.1.0",
+  "description": "Audit and fix your site's SEO, GEO and AEO so Google and AI answer engines (ChatGPT, Perplexity, Claude) can read, quote and recommend it.",
+  "author": { "name": "Paulie-Aditya" },
+  "license": "MIT",
+  "keywords": ["seo", "geo", "aeo", "llms.txt", "schema", "ai-search", "chatgpt"]
+}
