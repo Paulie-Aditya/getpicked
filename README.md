@@ -46,7 +46,15 @@ No Claude needed:
 node skills/getpicked/scripts/scan.mjs https://yoursite.com --out .getpicked
 ```
 
-Node 18+, zero dependencies. Prints a Markdown report and saves JSON.
+Node 18+, zero dependencies.
+
+Options:
+
+- `--pages N` limits crawling to at most 50 pages (default: 12).
+- `--out DIRECTORY` writes both `<host>-<date>.json` and `<host>-<date>.md`; `.getpicked/` is an example directory and is already ignored by Git.
+- `--quiet` suppresses progress messages on stderr; it does not suppress the Markdown report.
+
+The Markdown report is always printed to stdout. With `--out`, the JSON and Markdown files are saved as sibling files in that directory.
 
 ## Install without the plugin system
 
